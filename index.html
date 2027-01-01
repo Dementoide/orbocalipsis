@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; connect-src 'self' wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Arcade de una invasión de pelotas alienígenas, de 1 a 4 jugadores.">
+<meta name="theme-color" content="#201329">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Orbocalipsis">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="iconos/192.png">
+<link rel="apple-touch-icon" href="iconos/180.png">
+<title>Orbocalipsis</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage"><canvas id="cv" width="1280" height="720" aria-label="Pantalla de juego"></canvas></main>
+<div id="touch" hidden>
+  <div><button data-t="left" aria-label="Izquierda">◀</button><button data-t="down" aria-label="Agacharse">▼</button><button data-t="right" aria-label="Derecha">▶</button></div>
+  <button id="tpause" aria-label="Pausa">II</button>
+  <div><button data-t="dash">Dash</button><button data-t="shoot">Tirar</button><button data-t="jump">Salto</button><button data-t="skill" hidden>Habilidad</button></div>
+</div>
+<div id="ui"></div>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status"></div>
+<script src="js/data.js"></script>
+<script src="js/stages.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/net.js"></script>
+<script src="js/art.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/save.js"></script>
+<script src="js/account.js"></script>
+<script src="js/render.js"></script>
+<script src="js/linea.js"></script>
+<script src="js/room.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
